@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voxa — запись, расшифровка и диктовка для Mac</title>
+<meta name="description" content="Записывайте встречи, находите фразы и диктуйте текст на Mac. Voxa распознаёт речь и делает конспекты локально.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"><script defer src="script.js"></script>
+</head><body>
+<header><a class="brand" href="#home"><i></i>Voxa</a><nav><a href="#features">Возможности</a><a href="#assistant">ИИ-помощница</a><a href="#privacy">Приватность</a></nav><a class="top" href="#download">Скачать <span>↓</span></a></header>
+<main id="home">
+<section class="hero">
+<div class="intro"><div class="tag"><svg width="15" height="17" viewBox="0 0 24 26" aria-hidden="true"><path fill="currentColor" d="M17 0q0 5-5 6 0-5 5-6M22 9c-5 3-4 9 1 10-5 11-7 4-11 5-4 0-5 5-10-5C-2 9 4 5 9 7c5 2 7-4 13 2"/></svg> Для macOS</div>
+<h1>Вы говорите.<br>Voxa <em>пишет.</em></h1>
+<p>Записывайте встречи, диктуйте сообщения и получайте<br class="wide"> конспекты. Всё обрабатывается на вашем Mac.</p>
+<a class="action" href="#features">Посмотреть в деле <span>↓</span></a></div>
+<div class="sound"><canvas aria-hidden="true"></canvas>
+<div class="capsule"><button id="play" aria-label="Приостановить демонстрацию"><b></b></button><div class="bars"></div><time>00:00</time></div>
+</div></section>
+<section class="wrap reveal" id="features"><small>01 / Разговоры</small><h2>От разговора<br>до <em>главной мысли.</em></h2>
+<div class="demo"><div class="choices">
+<button aria-pressed="true">Запись встречи</button><button aria-pressed="false">Расшифровка</button><button aria-pressed="false">ИИ-конспект</button></div>
+<div id="explain"></div>
+<article><div class="traffic"><i></i>Обсуждение запуска</div><div id="example" aria-live="polite"></div></article></div>
+</section>
+<section class="wrap duo reveal"><div><small>02 / Диктовка</small><h2>Вместо <em>клавиатуры.</em></h2><p>Поставьте курсор в поле ввода и нажмите выбранную клавишу. Voxa вставит текст туда, где вы пишете. Можно удерживать клавишу или нажать дважды — для старта и остановки.</p></div>
+<div class="typing"><div><kbd>F6</kbd> Голосовой ввод</div><strong id="typed"></strong></div></section>
+<section id="assistant" class="reveal"><div class="wrap duo"><div class="buddy"><div class="drop"><i></i><i></i></div></div><div><small>03 / ИИ-помощница</small><h2>Знакомьтесь,<br>я <em>Voxa.</em></h2><p>Я живу в левом меню. Подскажу, как настроить приложение, открою нужный раздел и подсвечу кнопку.</p>
+<div class="chat"><div class="chat-question">Как поменять микрофон?</div><div id="answer">Откройте настройки и перейдите в раздел «Звук и микрофон». Там можно выбрать устройство и проверить его.</div></div></div></div></section>
+<section class="wrap reveal more"><small>04 / Инструменты</small><h2>Всё можно <em>найти.</em></h2>
+<details open><summary>Поиск по всем разговорам</summary><p>Введите слово или фразу. Откройте совпадение, чтобы перейти к нужному моменту записи. В поиск можно включить заметки, переводы и конспекты.</p></details>
+<details><summary>Спикеры и синхронное чтение</summary><p>Читайте текст по участникам, по строкам или целиком. Во время воспроизведения Voxa подсвечивает слова и прокручивает текст вслед за голосом.</p></details>
+<details><summary>Закладки и экспорт</summary><p>Отмечайте важные моменты прямо во время встречи. Сохраните текст разговора или экспортируйте сразу несколько расшифровок в TXT.</p></details>
+<details><summary>Перевод и модели ИИ</summary><p>Для русской речи уже установлена GigaAM. В настройках можно скачать Whisper, выбрать модель для диктовки и добавить Qwen для перевода, конспектов и чата.</p></details>
+<details><summary>Напоминания о звонках</summary><p>Когда Voxa замечает признаки звонка, она предлагает начать запись. Вы решаете, когда нажать кнопку. Плавающую панель с таймером можно передвинуть или скрыть.</p></details>
+</section>
+<section id="privacy" class="wrap reveal"><small>05 / Приватность</small><h2>Ваши разговоры<br>остаются <em>у вас.</em></h2><p>Записи и расшифровки хранятся на Mac. После загрузки моделей можно работать без интернета. Удалённые разговоры можно восстановить из корзины Voxa в течение 30 дней.</p></section>
+<section id="download"><canvas aria-hidden="true"></canvas><div class="reveal"><h2>Voxa на <em>вашем Mac.</em></h2><a class="download-file" href="https://github.com/voxa-studio-app/voxa/releases/download/v0.5.7/Voxa-0.5.7-AppleSilicon.dmg">Скачать Voxa ↓</a><p id="soon">Версия 0.5.7 · 222 МБ</p><small>macOS 14 и новее · Apple Silicon</small></div></section>
+</main><footer><a class="brand" href="#home"><i></i>Voxa</a><a href="#home">Наверх ↑</a></footer></body></html>
